@@ -1,0 +1,30 @@
+Dependencies for Project 'EcoLight Maestro - Time Intensity Adaptive Street Light Automation', Target 'Target 1': (DO NOT MODIFY !)
+F (.\Startup.s)(0x532C14EA)(--cpu ARM7TDMI --pd "__EVAL SETA 1" -g --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips--list .\startup.lst --xref -o .\startup.o --depend .\startup.d)
+F (.\delay.c)(0x68B4447B)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\delay.o --omf_browse .\delay.crf --depend .\delay.d)
+F (.\delay.h)(0x68B40C21)()
+F (.\lcd_functionality.c)(0x68B45C85)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\lcd_functionality.o --omf_browse .\lcd_functionality.crf --depend .\lcd_functionality.d)
+I (lcd_headers.h)(0x68B459ED)
+I (delay.h)(0x68B40C21)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+F (.\lcd_headers.h)(0x68B459ED)()
+F (.\Application.c)(0x68B4A0B5)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\application.o --omf_browse .\application.crf --depend .\application.d)
+I (lcd_headers.h)(0x68B459ED)
+I (delay.h)(0x68B40C21)
+I (KeyPad.h)(0x68B439D0)
+I (RTC.h)(0x68B44D06)
+I (C:\Keil\ARM\ARMCC\include\stdio.h)(0x51C7E87C)
+I (C:\Keil\ARM\ARMCC\include\string.h)(0x51C7E87C)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+I (VectInt.h)(0x68B47385)
+F (.\KeyPad.h)(0x68B439D0)()
+F (.\KeyPad.c)(0x68B44266)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\keypad.o --omf_browse .\keypad.crf --depend .\keypad.d)
+I (KeyPad.h)(0x68B439D0)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+F (.\RTC.c)(0x68B45C29)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\rtc.o --omf_browse .\rtc.crf --depend .\rtc.d)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+I (RTC.h)(0x68B44D06)
+F (.\RTC.h)(0x68B44D06)()
+F (.\VectInt.c)(0x68B49C07)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\vectint.o --omf_browse .\vectint.crf --depend .\vectint.d)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+I (VectInt.h)(0x68B47385)
+F (.\VectInt.h)(0x68B47385)()

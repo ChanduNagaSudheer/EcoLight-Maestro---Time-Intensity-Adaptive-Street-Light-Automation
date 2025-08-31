@@ -1,0 +1,9 @@
+.\application.o: Application.c
+.\application.o: lcd_headers.h
+.\application.o: delay.h
+.\application.o: KeyPad.h
+.\application.o: RTC.h
+.\application.o: C:\Keil\ARM\ARMCC\bin\..\include\stdio.h
+.\application.o: C:\Keil\ARM\ARMCC\bin\..\include\string.h
+.\application.o: C:\Keil\ARM\Inc\Philips\LPC21xx.h
+.\application.o: VectInt.h

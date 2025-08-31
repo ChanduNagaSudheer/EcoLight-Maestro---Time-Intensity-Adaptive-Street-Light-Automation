@@ -1,0 +1,12 @@
+--cpu ARM7TDMI
+".\startup.o"
+".\delay.o"
+".\lcd_functionality.o"
+".\application.o"
+".\keypad.o"
+".\rtc.o"
+".\vectint.o"
+--strict --scatter ".\EcoLight Maestro - Time Intensity Adaptive Street Light Automation.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\EcoLight Maestro - Time Intensity Adaptive Street Light Automation.map" -o ".\EcoLight Maestro - Time Intensity Adaptive Street Light Automation.axf"

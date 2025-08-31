@@ -1,0 +1,34 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Project:</h2>
+C:\Users\chand\OneDrive\Desktop\MINI_PROJECT\EcoLight Maestro - Time Intensity Adaptive Street Light Automation.uvproj
+Project File Date:  09/01/2025
+
+<h2>Output:</h2>
+Build target 'Target 1'
+compiling Application.c...
+RTC.h(1): warning:  #1295-D: Deprecated declaration RTC_Init - give arg types
+  void RTC_Init();
+RTC.h(2): warning:  #1-D: last line of file ends without a newline
+  unsigned int* RTC_Read(void);
+VectInt.h(1): warning:  #1295-D: Deprecated declaration inter_init - give arg types
+  void inter_init();
+VectInt.h(2): warning:  #1-D: last line of file ends without a newline
+  void myISR() __irq;
+VectInt.h(2): warning:  #1295-D: Deprecated declaration myISR - give arg types
+  void myISR() __irq;
+Application.c(10): warning:  #177-D: variable "ptr" was declared but never referenced
+        unsigned int* ptr;
+Application.c(11): warning:  #177-D: variable "ch" was declared but never referenced
+        char ch[]="Chandu";
+Application.c(12): warning:  #177-D: variable "buffer" was declared but never referenced
+   char buffer[20];
+Application.c(13): warning:  #550-D: variable "i" was set but never used
+        int i;
+Application.c: 9 warnings, 0 errors
+linking...
+Program Size: Code=2148 RO-data=16 RW-data=0 ZI-data=1280  
+FromELF: creating hex file...
+".\EcoLight Maestro - Time Intensity Adaptive Street Light Automation.axf" - 0 Error(s), 9 Warning(s).
